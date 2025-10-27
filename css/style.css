@@ -68,8 +68,8 @@ form input{
 form input::placeholder {
   color: #5e5a5a;
 }
-form input::placeholder:focus {
-  color: white;
+form input:focus::placeholder {
+  color: transparent;
 }
 
  form button {
