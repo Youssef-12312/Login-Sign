@@ -1,6 +1,6 @@
-:root {
+  :root {
   --in-background-color: linear-gradient(to right, aqua, rgb(125, 114, 226), #d182ff);
-}
+} 
 
 body {
   background: #070924;
@@ -38,10 +38,10 @@ form input:focus::placeholder {
 }
 
 
-form  .input-info i {
+form  .input-info i{
   position: relative;
-  right: 45px;       /* تبقى في نهاية السطر */
-  top: 50%;       /* في النص رأسيًا */
+  right: 45px;       
+  top: 50%;       
   transform: translateY(-5%);
   color: aqua;
   font-size: 18px;
@@ -127,4 +127,4 @@ form a {
   form a {
     left: 50px;
   }
-}
+}  
